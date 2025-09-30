@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <title>Cake Delight - Bootstrap Cake Shop</title>
+  <meta name="description" content="A delicious cake shop website built with Bootstrap">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- Local Bootstrap CSS -->
+  <link href="asset/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body>
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-pink" style="background-color: #d63384;">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="#">Cake Delight</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link active" href="#">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#cakes">Cakes</a></li>
+          <li class="nav-item"><a class="nav-link" href="#pricing">Pricing</a></li>
+          <li class="nav-item"><a class="nav-link" href="#faqs">FAQs</a></li>
+          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="py-5 text-center bg-light">
+    <div class="container">
+      <h1 class="display-4 fw-bold text-pink" style="color: #d63384;">Welcome to Cake Delight</h1>
+      <p class="lead">Indulge in our freshly baked cakes, crafted with love and the finest ingredients.</p>
+      <a href="#cakes" class="btn btn-lg btn-pink" style="background-color: #d63384; color: #fff;">View Cakes</a>
+    </div>
+  </section>
+
+  <!-- Cakes Section -->
+  <section id="cakes" class="py-5">
+    <div class="container">
+      <h2 class="mb-4 text-center fw-bold" style="color: #d63384;">Our Cakes</h2>
+      <div class="row">
+        <div class="col-md-4 mb-4">
+          <div class="card h-100 shadow-sm">
+            <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=400&q=80" class="card-img-top" alt="Chocolate Cake">
+            <div class="card-body">
+              <h5 class="card-title">Chocolate Truffle</h5>
+              <p class="card-text">Rich, moist chocolate cake layered with creamy chocolate ganache.</p>
+              <span class="badge bg-pink" style="background-color: #d63384;">Best Seller</span>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4 mb-4">
+          <div class="card h-100 shadow-sm">
+            <img src="https://images.unsplash.com/photo-1519864600265-abb23847ef2c?auto=format&fit=crop&w=400&q=80" class="card-img-top" alt="Red Velvet Cake">
+            <div class="card-body">
+              <h5 class="card-title">Red Velvet</h5>
+              <p class="card-text">Classic red velvet cake with smooth cream cheese frosting.</p>
+              <span class="badge bg-secondary">Classic</span>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4 mb-4">
+          <div class="card h-100 shadow-sm">
+            <img src="https://images.unsplash.com/photo-1464347744102-11db6282f854?auto=format&fit=crop&w=400&q=80" class="card-img-top" alt="Fruit Cake">
+            <div class="card-body">
+              <h5 class="card-title">Fresh Fruit Cake</h5>
+              <p class="card-text">Light vanilla sponge topped with seasonal fresh fruits and whipped cream.</p>
+              <span class="badge bg-success">New</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Pricing Section -->
+  <section id="pricing" class="py-5 bg-light">
+    <div class="container">
+      <h2 class="mb-4 text-center fw-bold" style="color: #d63384;">Pricing</h2>
+      <div class="row">
+        <div class="col-md-4">
+          <div class="card mb-4 shadow-sm border-pink" style="border-color: #d63384;">
+            <div class="card-header text-center" style="background-color: #d63384; color: #fff;">
+              <h4 class="my-0 fw-normal">Small</h4>
+            </div>
+            <div class="card-body">
+              <h1 class="card-title pricing-card-title">₹299 <small class="text-muted">/ 0.5kg</small></h1>
+              <ul class="list-unstyled mt-3 mb-4">
+                <li>Serves 2-4</li>
+                <li>Any flavor</li>
+                <li>Free candles</li>
+              </ul>
+              <button type="button" class="btn btn-outline-pink" style="border-color: #d63384; color: #d63384;">Order Now</button>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card mb-4 shadow-sm border-pink" style="border-color: #d63384;">
+            <div class="card-header text-center" style="background-color: #d63384; color: #fff;">
+              <h4 class="my-0 fw-normal">Medium</h4>
+            </div>
+            <div class="card-body">
+              <h1 class="card-title pricing-card-title">₹549 <small class="text-muted">/ 1kg</small></h1>
+              <ul class="list-unstyled mt-3 mb-4">
+                <li>Serves 6-8</li>
+                <li>Any flavor</li>
+                <li>Free delivery</li>
+              </ul>
+              <button type="button" class="btn btn-pink" style="background-color: #d63384; color: #fff;">Order Now</button>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card mb-4 shadow-sm border-pink" style="border-color: #d63384;">
+            <div class="card-header text-center" style="background-color: #d63384; color: #fff;">
+              <h4 class="my-0 fw-normal">Large</h4>
+            </div>
+            <div class="card-body">
+              <h1 class="card-title pricing-card-title">₹999 <small class="text-muted">/ 2kg</small></h1>
+              <ul class="list-unstyled mt-3 mb-4">
+                <li>Serves 12-16</li>
+                <li>Custom design</li>
+                <li>Free delivery & candles</li>
+              </ul>
+              <button type="button" class="btn btn-pink" style="background-color: #d63384; color: #fff;">Order Now</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQs Section -->
+  <section id="faqs" class="py-5">
+    <div class="container">
+      <h2 class="mb-4 text-center fw-bold" style="color: #d63384;">FAQs</h2>
+      <div class="accordion" id="faqAccordion">
+        <div class="accordion-item">
+          <h2 class="accordion-header" id="faq1">
+            <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapse1">
+              Do you offer eggless cakes?
+            </button>
+          </h2>
+          <div id="collapse1" class="accordion-collapse collapse show" data-bs-parent="#faqAccordion">
+            <div class="accordion-body">
+              Yes, all our cakes are available in eggless variants. Please mention your preference while ordering.
+            </div>
+          </div>
+        </div>
+        <div class="accordion-item">
+          <h2 class="accordion-header" id="faq2">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse2">
+              How much time in advance should I order?
+            </button>
+          </h2>
+          <div id="collapse2" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+            <div class="accordion-body">
+              We recommend placing your order at least 24 hours in advance for custom cakes.
+            </div>
+          </div>
+        </div>
+        <div class="accordion-item">
+          <h2 class="accordion-header" id="faq3">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse3">
+              Do you deliver?
+            </button>
+          </h2>
+          <div id="collapse3" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+            <div class="accordion-body">
+              Yes, we offer free delivery for orders above ₹500 within city limits.
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="py-5 bg-light">
+    <div class="container">
+      <h2 class="mb-4 text-center fw-bold" style="color: #d63384;">About Us</h2>
+      <p class="text-center">Cake Delight is a family-owned bakery passionate about creating memorable moments with delicious cakes. Inspired by <a href="https://getbootstrap.com/docs/5.3/components/card/" target="_blank">Bootstrap Cards</a> and <a href="https://getbootstrap.com/docs/5.3/components/navbar/" target="_blank">Navbars</a>, our website is as sweet as our treats!</p>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="py-4 text-white text-center" style="background-color: #d63384;">
+    <div class="container">
+      <small>&copy; 2025 Cake Delight. Made with <a href="https://getbootstrap.com/" class="text-white text-decoration-underline" target="_blank">Bootstrap</a>.</small>
+    </div>
+  </footer>
+
+  <!-- Local Bootstrap JS -->
+  <script src="asset/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
